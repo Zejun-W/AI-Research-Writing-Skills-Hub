@@ -31,20 +31,20 @@
 
 | 排名 | 仓库 | Stars | Forks | 类型 | 最适合 | 综合建议 |
 |---:|---|---:|---:|---|---|---:|
-| 1 | [binary-husky/gpt_academic](https://github.com/binary-husky/gpt_academic) | 71,772 | 8,267 | research-assistant | 需要图形界面、中文生态和大量现成学术插件的研究者。 | 4.7/5 |
-| 2 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 60,362 | 4,579 | writing-workflow | 需要完整论文生命周期管理、希望降低幻觉和引用风险的研究者。 | 5.0/5 |
-| 3 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 60,167 | 5,246 | scientific-skills | 需要让编码Agent执行数据分析、科学计算和多步骤科研任务的团队。 | 4.5/5 |
-| 4 | [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) | 36,679 | 2,557 | prompt-collection | 希望直接复制提示词并快速改善论文表达的中文用户。 | 4.9/5 |
-| 5 | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 20,695 | 1,647 | autonomous-research | 希望把科研任务拆成持续循环、并用Agent推动进度的研究者。 | 4.4/5 |
-| 6 | [pengsida/learning_research](https://github.com/pengsida/learning_research) | 16,325 | 780 | research-methodology | 计算机视觉、机器学习方向的研究生，以及希望构建长期科研习惯的用户。 | 4.8/5 |
-| 7 | [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | 15,695 | 673 | writing-workflow | 主要使用OpenAI Codex完成论文规划、审稿、修改与质量检查的研究者。 | 5.0/5 |
-| 8 | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 15,159 | 1,044 | ai-research-engineering | 需要让Agent同时理解AI实验工程与论文写作的计算机研究者。 | 4.8/5 |
-| 9 | [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | 15,108 | 2,099 | autonomous-research | 研究自动科研系统、复现实验流水线或进行Agent研究的用户。 | 4.2/5 |
-| 10 | [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | 15,062 | 1,733 | autonomous-research | 希望研究或搭建长流程自动科研系统，并保留人机协作检查点的用户。 | 4.4/5 |
-| 11 | [Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills) | 8,951 | 412 | writing-skill | 需要小而精、容易定制的计算机论文写作Skill用户。 | 4.9/5 |
-| 12 | [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | 7,615 | 1,022 | autonomous-research | 研究自动科学发现、Agent搜索策略与端到端论文生成的用户。 | 4.1/5 |
-| 13 | [HKUDS/AI-Researcher](https://github.com/HKUDS/AI-Researcher) | 5,940 | 735 | autonomous-research | 希望研究多Agent科研系统或从种子论文扩展研究方向的用户。 | 4.0/5 |
-| 14 | [ahmetbersoz/chatgpt-prompts-for-academic-writing](https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing) | 5,104 | 401 | prompt-collection | 刚开始使用LLM辅助学术写作、希望快速获得任务模板的用户。 | 4.2/5 |
+| 1 | [binary-husky/gpt_academic](https://github.com/binary-husky/gpt_academic) | 71,771 | 8,266 | research-assistant | 需要图形界面、中文生态和大量现成学术插件的研究者。 | 4.7/5 |
+| 2 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 60,460 | 4,585 | writing-workflow | 需要完整论文生命周期管理、希望降低幻觉和引用风险的研究者。 | 5.0/5 |
+| 3 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 60,273 | 5,253 | scientific-skills | 需要让编码Agent执行数据分析、科学计算和多步骤科研任务的团队。 | 4.5/5 |
+| 4 | [Leey21/awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) | 36,696 | 2,557 | prompt-collection | 希望直接复制提示词并快速改善论文表达的中文用户。 | 4.9/5 |
+| 5 | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 20,750 | 1,649 | autonomous-research | 希望把科研任务拆成持续循环、并用Agent推动进度的研究者。 | 4.4/5 |
+| 6 | [pengsida/learning_research](https://github.com/pengsida/learning_research) | 16,333 | 780 | research-methodology | 计算机视觉、机器学习方向的研究生，以及希望构建长期科研习惯的用户。 | 4.8/5 |
+| 7 | [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | 15,724 | 678 | writing-workflow | 主要使用OpenAI Codex完成论文规划、审稿、修改与质量检查的研究者。 | 5.0/5 |
+| 8 | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 15,178 | 1,049 | ai-research-engineering | 需要让Agent同时理解AI实验工程与论文写作的计算机研究者。 | 4.8/5 |
+| 9 | [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | 15,112 | 2,098 | autonomous-research | 研究自动科研系统、复现实验流水线或进行Agent研究的用户。 | 4.2/5 |
+| 10 | [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | 15,066 | 1,734 | autonomous-research | 希望研究或搭建长流程自动科研系统，并保留人机协作检查点的用户。 | 4.4/5 |
+| 11 | [Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills) | 8,972 | 412 | writing-skill | 需要小而精、容易定制的计算机论文写作Skill用户。 | 4.9/5 |
+| 12 | [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | 7,616 | 1,021 | autonomous-research | 研究自动科学发现、Agent搜索策略与端到端论文生成的用户。 | 4.1/5 |
+| 13 | [HKUDS/AI-Researcher](https://github.com/HKUDS/AI-Researcher) | 5,941 | 735 | autonomous-research | 希望研究多Agent科研系统或从种子论文扩展研究方向的用户。 | 4.0/5 |
+| 14 | [ahmetbersoz/chatgpt-prompts-for-academic-writing](https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing) | 5,105 | 400 | prompt-collection | 刚开始使用LLM辅助学术写作、希望快速获得任务模板的用户。 | 4.2/5 |
 | 15 | [xuhangc/ChatGPT-Academic-Prompt](https://github.com/xuhangc/ChatGPT-Academic-Prompt) | 794 | 84 | prompt-collection | 面向AI顶会写作、需要具体表达模板的研究者。 | 4.1/5 |
 | 16 | [andrehuang/academic-writing-agents](https://github.com/andrehuang/academic-writing-agents) | 259 | 26 | review-agents | 论文接近定稿、希望进行分角色系统审查的用户。 | 4.3/5 |
 | 17 | [SNL-UCSB/paper-writing-skill](https://github.com/SNL-UCSB/paper-writing-skill) | 257 | 18 | writing-skill | 重视论文论证结构、压缩表达和系统编辑流程的研究者。 | 4.7/5 |
