@@ -1,7 +1,7 @@
 [
   {
     "repo": "binary-husky/gpt_academic",
-    "stars": 71793,
+    "stars": 71790,
     "category": "research-assistant",
     "license": "GPL-3.0",
     "supports": [
@@ -33,15 +33,15 @@
     ],
     "recommendation": 4.7,
     "url": "https://github.com/binary-husky/gpt_academic",
-    "forks": 8259,
+    "forks": 8258,
     "open_issues": 333,
-    "updated_at": "2026-12-21T08:23:18Z",
+    "updated_at": "2026-12-22T08:58:02Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "Imbad0202/academic-research-skills",
-    "stars": 61358,
+    "stars": 61456,
     "category": "writing-workflow",
     "license": "NOASSERTION",
     "supports": [
@@ -73,15 +73,15 @@
     ],
     "recommendation": 5.0,
     "url": "https://github.com/Imbad0202/academic-research-skills",
-    "forks": 4659,
-    "open_issues": 68,
-    "updated_at": "2026-12-21T09:00:56Z",
+    "forks": 4664,
+    "open_issues": 51,
+    "updated_at": "2026-12-22T08:56:02Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "K-Dense-AI/scientific-agent-skills",
-    "stars": 61165,
+    "stars": 61314,
     "category": "scientific-skills",
     "license": "MIT",
     "supports": [
@@ -115,15 +115,15 @@
     ],
     "recommendation": 4.5,
     "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-    "forks": 5322,
-    "open_issues": 123,
-    "updated_at": "2026-12-21T09:00:54Z",
+    "forks": 5337,
+    "open_issues": 124,
+    "updated_at": "2026-12-22T08:51:06Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "Leey21/awesome-ai-research-writing",
-    "stars": 36860,
+    "stars": 36881,
     "category": "prompt-collection",
     "license": "Check upstream",
     "supports": [
@@ -159,13 +159,13 @@
     "url": "https://github.com/Leey21/awesome-ai-research-writing",
     "forks": 2560,
     "open_issues": 21,
-    "updated_at": "2026-12-21T08:34:12Z",
+    "updated_at": "2026-12-22T06:30:42Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
-    "stars": 21120,
+    "stars": 21182,
     "category": "autonomous-research",
     "license": "MIT",
     "supports": [
@@ -197,15 +197,15 @@
     ],
     "recommendation": 4.4,
     "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
-    "forks": 1666,
-    "open_issues": 85,
-    "updated_at": "2026-12-21T08:51:14Z",
+    "forks": 1673,
+    "open_issues": 89,
+    "updated_at": "2026-12-22T08:34:29Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "pengsida/learning_research",
-    "stars": 16422,
+    "stars": 16431,
     "category": "research-methodology",
     "license": "Check upstream",
     "supports": [
@@ -236,15 +236,15 @@
     ],
     "recommendation": 4.8,
     "url": "https://github.com/pengsida/learning_research",
-    "forks": 783,
+    "forks": 786,
     "open_issues": 0,
-    "updated_at": "2026-12-21T08:47:08Z",
+    "updated_at": "2026-12-22T08:49:56Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "Imbad0202/academic-research-skills-codex",
-    "stars": 15988,
+    "stars": 16009,
     "category": "writing-workflow",
     "license": "NOASSERTION",
     "supports": [
@@ -276,14 +276,14 @@
     "recommendation": 5.0,
     "url": "https://github.com/Imbad0202/academic-research-skills-codex",
     "forks": 696,
-    "open_issues": 2,
-    "updated_at": "2026-12-21T08:58:50Z",
+    "open_issues": 1,
+    "updated_at": "2026-12-22T08:59:15Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "Orchestra-Research/AI-Research-SKILLs",
-    "stars": 15344,
+    "stars": 15370,
     "category": "ai-research-engineering",
     "license": "MIT",
     "supports": [
@@ -316,15 +316,15 @@
     ],
     "recommendation": 4.8,
     "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
-    "forks": 1062,
-    "open_issues": 33,
-    "updated_at": "2026-12-21T08:38:30Z",
+    "forks": 1063,
+    "open_issues": 34,
+    "updated_at": "2026-12-22T08:26:30Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "SakanaAI/AI-Scientist",
-    "stars": 15161,
+    "stars": 15169,
     "category": "autonomous-research",
     "license": "NOASSERTION",
     "supports": [
@@ -358,15 +358,15 @@
     ],
     "recommendation": 4.2,
     "url": "https://github.com/SakanaAI/AI-Scientist",
-    "forks": 2097,
+    "forks": 2096,
     "open_issues": 124,
-    "updated_at": "2026-12-21T06:18:44Z",
+    "updated_at": "2026-12-22T06:34:09Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "aiming-lab/AutoResearchClaw",
-    "stars": 15107,
+    "stars": 15106,
     "category": "autonomous-research",
     "license": "MIT",
     "supports": [
@@ -401,13 +401,13 @@
     "url": "https://github.com/aiming-lab/AutoResearchClaw",
     "forks": 1737,
     "open_issues": 30,
-    "updated_at": "2026-12-21T08:56:09Z",
+    "updated_at": "2026-12-22T08:38:20Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "Master-cai/Research-Paper-Writing-Skills",
-    "stars": 9154,
+    "stars": 9174,
     "category": "writing-skill",
     "license": "MIT",
     "supports": [
@@ -439,15 +439,15 @@
     ],
     "recommendation": 4.9,
     "url": "https://github.com/Master-cai/Research-Paper-Writing-Skills",
-    "forks": 424,
+    "forks": 426,
     "open_issues": 2,
-    "updated_at": "2026-12-21T08:47:21Z",
+    "updated_at": "2026-12-22T08:38:35Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "SakanaAI/AI-Scientist-v2",
-    "stars": 7652,
+    "stars": 7657,
     "category": "autonomous-research",
     "license": "NOASSERTION",
     "supports": [
@@ -479,15 +479,15 @@
     ],
     "recommendation": 4.1,
     "url": "https://github.com/SakanaAI/AI-Scientist-v2",
-    "forks": 1026,
+    "forks": 1027,
     "open_issues": 82,
-    "updated_at": "2026-12-21T06:19:03Z",
+    "updated_at": "2026-12-22T07:52:01Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "HKUDS/AI-Researcher",
-    "stars": 5963,
+    "stars": 5964,
     "category": "autonomous-research",
     "license": "MIT",
     "supports": [
@@ -519,11 +519,11 @@
     ],
     "recommendation": 4.0,
     "url": "https://github.com/HKUDS/AI-Researcher",
-    "forks": 736,
-    "open_issues": 9,
-    "updated_at": "2026-12-21T08:10:03Z",
+    "forks": 738,
+    "open_issues": 10,
+    "updated_at": "2026-12-22T00:51:30Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "ahmetbersoz/chatgpt-prompts-for-academic-writing",
@@ -560,9 +560,9 @@
     "url": "https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing",
     "forks": 404,
     "open_issues": 2,
-    "updated_at": "2026-12-20T17:35:30Z",
+    "updated_at": "2026-12-22T03:33:22Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "xuhangc/ChatGPT-Academic-Prompt",
@@ -601,7 +601,7 @@
     "open_issues": 0,
     "updated_at": "2026-12-15T00:01:14Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "andrehuang/academic-writing-agents",
@@ -640,7 +640,7 @@
     "open_issues": 1,
     "updated_at": "2026-12-20T14:31:53Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "SNL-UCSB/paper-writing-skill",
@@ -716,7 +716,7 @@
     "open_issues": 2,
     "updated_at": "2026-12-18T04:03:48Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "dixiyao/LLM-Academic-Writing",
@@ -753,7 +753,7 @@
     "open_issues": 2,
     "updated_at": "2026-12-17T23:59:55Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   },
   {
     "repo": "BevalZ/awesome-prompt-for-academic",
@@ -792,6 +792,6 @@
     "open_issues": 0,
     "updated_at": "2026-12-15T22:51:22Z",
     "archived": false,
-    "last_checked": "2026-12-21"
+    "last_checked": "2026-12-22"
   }
 ]
